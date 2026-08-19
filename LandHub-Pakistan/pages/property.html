@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>LandHub Pakistan</title>
+
+    <link rel="stylesheet"
+          href="../style.css">
+
+    <style>
+
+        .property-page {
+
+            max-width: 1100px;
+
+            margin: 50px auto;
+
+            padding: 20px;
+
+        }
+
+
+        .back-btn {
+
+            padding: 10px 18px;
+
+            border: none;
+
+            border-radius: 6px;
+
+            cursor: pointer;
+
+            margin-bottom: 25px;
+
+        }
+
+
+        .property-gallery {
+
+            display: grid;
+
+            grid-template-columns: 2fr 1fr;
+
+            gap: 15px;
+
+            margin-bottom: 30px;
+
+        }
+
+
+        .property-gallery img {
+
+            width: 100%;
+
+            height: 100%;
+
+            object-fit: cover;
+
+            border-radius: 12px;
+
+        }
+
+
+        .main-photo {
+
+            height: 450px;
+
+        }
+
+
+        .side-photos {
+
+            display: grid;
+
+            grid-template-rows: 1fr 1fr;
+
+            gap: 15px;
+
+        }
+
+
+        .side-photos img {
+
+            height: 217px;
+
+        }
+
+
+        .property-content {
+
+            background: white;
+
+            padding: 30px;
+
+            border-radius: 12px;
+
+        }
+
+
+        .property-category {
+
+            display: inline-block;
+
+            padding: 7px 14px;
+
+            border-radius: 20px;
+
+            background: #e5f5eb;
+
+            color: #276749;
+
+            font-weight: bold;
+
+            margin-bottom: 15px;
+
+        }
+
+
+        .property-content h1 {
+
+            font-size: 35px;
+
+            margin-bottom: 10px;
+
+        }
+
+
+        .property-location {
+
+            color: #65756d;
+
+            margin-bottom: 20px;
+
+        }
+
+
+        .property-price {
+
+            font-size: 26px;
+
+            font-weight: bold;
+
+            color: #276749;
+
+            margin-bottom: 25px;
+
+        }
+
+
+        .details {
+
+            display: grid;
+
+            grid-template-columns: repeat(4, 1fr);
+
+            gap: 15px;
+
+            margin-bottom: 30px;
+
+        }
+
+
+        .detail {
+
+            padding: 18px;
+
+            background: #f4f7f5;
+
+            border-radius: 8px;
+
+        }
+
+
+        .detail small {
+
+            display: block;
+
+            color: #718078;
+
+            margin-bottom: 7px;
+
+        }
+
+
+        .description {
+
+            line-height: 1.8;
+
+            color: #5e6e66;
+
+        }
+
+
+        .owner {
+
+            margin-top: 30px;
+
+            padding: 20px;
+
+            background: #f4f7f5;
+
+            border-radius: 10px;
+
+        }
+
+
+        .buttons {
+
+            display: flex;
+
+            gap: 12px;
+
+            margin-top: 20px;
+
+            flex-wrap: wrap;
+
+        }
+
+
+        .buttons button {
+
+            padding: 12px 20px;
+
+            border: none;
+
+            border-radius: 7px;
+
+            cursor: pointer;
+
+        }
+
+
+        .contact {
+
+            background: #173b2c;
+
+            color: white;
+
+        }
+
+
+        .book {
+
+            background: #276749;
+
+            color: white;
+
+        }
+
+
+        .save {
+
+            background: white;
+
+            color: #276749;
+
+            border: 1px solid #276749 !important;
+
+        }
+
+
+        @media(max-width: 700px) {
+
+            .property-gallery {
+
+                grid-template-columns: 1fr;
+
+            }
+
+
+            .details {
+
+                grid-template-columns: 1fr 1fr;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+
+<body>
+
+
+<header class="navbar">
+
+    <div class="logo">
+
+        🌿 LandHub
+        <span>Pakistan</span>
+
+    </div>
+
+
+    <nav>
+
+        <a href="../index.html">
+            Home
+        </a>
+
+        <a href="../index.html#properties">
+            Properties
+        </a>
+
+    </nav>
+
+</header>
+
+
+
+<main class="property-page">
+
+
+    <button
+        class="back-btn"
+        onclick="history.back()">
+
+        ← Back
+
+    </button>
+
+
+
+    <!-- IMAGES -->
+
+    <div class="property-gallery">
+
+
+        <div class="main-photo">
+
+            <img
+                id="mainImage"
+                src=""
+                alt="Property">
+
+        </div>
+
+
+        <div class="side-photos">
+
+            <img
+                id="imageTwo"
+                src=""
+                alt="Property">
+
+
+            <img
+                id="imageThree"
+                src=""
+                alt="Property">
+
+        </div>
+
+    </div>
+
+
+
+    <!-- PROPERTY CONTENT -->
+
+    <div class="property-content">
+
+
+        <span
+            class="property-category"
+            id="category">
+
+        </span>
+
+
+
+        <h1 id="title">
+
+        </h1>
+
+
+
+        <p
+            class="property-location"
+            id="location">
+
+        </p>
+
+
+
+        <div
+            class="property-price"
+            id="price">
+
+        </div>
+
+
+
+        <!-- DETAILS -->
+
+        <div class="details">
+
+
+            <div class="detail">
+
+                <small>
+                    Land Size
+                </small>
+
+                <strong id="size">
+                </strong>
+
+            </div>
+
+
+            <div class="detail">
+
+                <small>
+                    Land Type
+                </small>
+
+                <strong id="type">
+                </strong>
+
+            </div>
+
+
+            <div class="detail">
+
+                <small>
+                    Purpose
+                </small>
+
+                <strong id="purpose">
+                </strong>
+
+            </div>
+
+
+            <div class="detail">
+
+                <small>
+                    Status
+                </small>
+
+                <strong>
+                    Available
+                </strong>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- DESCRIPTION -->
+
+        <div class="description">
+
+            <h2>
+                About This Property
+            </h2>
+
+            <p id="description">
+            </p>
+
+        </div>
+
+
+
+        <!-- OWNER -->
+
+        <div class="owner">
+
+            <h3>
+                Property Owner
+            </h3>
+
+
+            <p>
+
+                <strong id="owner">
+                </strong>
+
+                <br>
+
+                <span id="ownerType">
+                </span>
+
+            </p>
+
+
+            <div class="buttons">
+
+
+                <button
+                    class="contact"
+                    onclick="contactOwner()">
+
+                    📞 Contact Owner
+
+                </button>
+
+
+                <button
+                    class="book"
+                    onclick="bookProperty()">
+
+                    📅 Request Booking
+
+                </button>
+
+
+                <button
+                    class="save"
+                    onclick="saveProperty(this)">
+
+                    ♡ Save Property
+
+                </button>
+
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+
+</main>
+
+
+
+<script>
+
+
+/* =====================================
+   ALL PROPERTY DATA
+===================================== */
+
+
+const propertyData = {
+
+
+    Agricultural: {
+
+        category:
+            "🌾 Agricultural",
+
+        title:
+            "5 Kanal Agricultural Land",
+
+        location:
+            "📍 Lahore, Punjab, Pakistan",
+
+        price:
+            "PKR 150,000 / Year",
+
+        size:
+            "5 Kanal",
+
+        type:
+            "Agricultural",
+
+        purpose:
+            "Rent",
+
+        description:
+            "Fertile agricultural land suitable for farming, crops, livestock and other permitted agricultural activities.",
+
+        owner:
+            "Muhammad Ali",
+
+        ownerType:
+            "Land Owner",
+
+        image1:
+            "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1200&q=90",
+
+        image2:
+            "https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=900&q=80",
+
+        image3:
+            "https://images.unsplash.com/photo-1492496913980-501348b61469?auto=format&fit=crop&w=900&q=80"
+
+    },
+
+
+    Industrial: {
+
+        category:
+            "🏭 Industrial",
+
+        title:
+            "10 Kanal Industrial Land",
+
+        location:
+            "📍 Rawalpindi, Punjab, Pakistan",
+
+        price:
+            "PKR 400,000 / Month",
+
+        size:
+            "10 Kanal",
+
+        type:
+            "Industrial",
+
+        purpose:
+            "Rent",
+
+        description:
+            "Large industrial land suitable for factories, warehouses, storage facilities and other permitted industrial activities.",
+
+        owner:
+            "Ahmed Khan",
+
+        ownerType:
+            "Property Owner",
+
+        image1:
+            "https://images.unsplash.com/photo-1565610222536-ef125c59da2e?auto=format&fit=crop&w=1200&q=90",
+
+        image2:
+            "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=900&q=80",
+
+        image3:
+            "https://images.unsplash.com/photo-1565793298595-6a879b1d9492?auto=format&fit=crop&w=900&q=80"
+
+    },
+
+
+    Commercial: {
+
+        category:
+            "🏢 Commercial",
+
+        title:
+            "Prime Commercial Plot",
+
+        location:
+            "📍 Islamabad, Pakistan",
+
+        price:
+            "PKR 250,000 / Month",
+
+        size:
+            "2 Kanal",
+
+        type:
+            "Commercial",
+
+        purpose:
+            "Rent",
+
+        description:
+            "Prime commercial land suitable for offices, shops, restaurants, showrooms and other permitted commercial activities.",
+
+        owner:
+            "Usman Malik",
+
+        ownerType:
+            "Property Owner",
+
+        image1:
+            "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=90",
+
+        image2:
+            "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=80",
+
+        image3:
+            "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80"
+
+    },
+
+
+    Residential: {
+
+        category:
+            "🏠 Residential",
+
+        title:
+            "1 Kanal Residential Plot",
+
+        location:
+            "📍 Karachi, Sindh, Pakistan",
+
+        price:
+            "PKR 80,000 / Month",
+
+        size:
+            "1 Kanal",
+
+        type:
+            "Residential",
+
+        purpose:
+            "Booking",
+
+        description:
+            "Residential plot available for booking in a developed locality with access to roads, utilities and basic facilities.",
+
+        owner:
+            "Hassan Ali",
+
+        ownerType:
+            "Property Owner",
+
+        image1:
+            "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1200&q=90",
+
+        image2:
+            "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
+
+        image3:
+            "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=80"
+
+    }
+
+};
+
+
+
+/* =====================================
+   GET SELECTED PROPERTY
+===================================== */
+
+
+const url =
+    new URLSearchParams(
+        window.location.search
+    );
+
+
+const selectedType =
+    url.get("type");
+
+
+const property =
+    propertyData[selectedType]
+    || propertyData.Agricultural;
+
+
+
+/* =====================================
+   PUT DATA ON PAGE
+===================================== */
+
+
+document.title =
+    property.title +
+    " | LandHub Pakistan";
+
+
+document.getElementById("category")
+    .textContent =
+    property.category;
+
+
+document.getElementById("title")
+    .textContent =
+    property.title;
+
+
+document.getElementById("location")
+    .textContent =
+    property.location;
+
+
+document.getElementById("price")
+    .textContent =
+    property.price;
+
+
+document.getElementById("size")
+    .textContent =
+    property.size;
+
+
+document.getElementById("type")
+    .textContent =
+    property.type;
+
+
+document.getElementById("purpose")
+    .textContent =
+    property.purpose;
+
+
+document.getElementById("description")
+    .textContent =
+    property.description;
+
+
+document.getElementById("owner")
+    .textContent =
+    property.owner;
+
+
+document.getElementById("ownerType")
+    .textContent =
+    property.ownerType;
+
+
+document.getElementById("mainImage")
+    .src =
+    property.image1;
+
+
+document.getElementById("imageTwo")
+    .src =
+    property.image2;
+
+
+document.getElementById("imageThree")
+    .src =
+    property.image3;
+
+
+
+/* =====================================
+   BUTTON FUNCTIONS
+===================================== */
+
+
+function contactOwner() {
+
+    alert(
+        "Contacting " +
+        property.owner +
+        " about " +
+        property.title
+    );
+
+}
+
+
+function bookProperty() {
+
+    alert(
+        "Booking request started for " +
+        property.title
+    );
+
+}
+
+
+function saveProperty(button) {
+
+    if (
+        button.textContent.includes("Save")
+    ) {
+
+        button.textContent =
+            "♥ Saved";
+
+    }
+
+    else {
+
+        button.textContent =
+            "♡ Save Property";
+
+    }
+
+}
+
+</script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,1543 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>LandHub Pakistan</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     NAVBAR
+========================= -->
+
+<header class="navbar">
+
+  <div class="logo">
+
+    <div class="brand-name">
+        🌿 LandHub
+        <span>Pakistan</span>
+    </div>
+
+    <div class="developer-name">
+        Developed by
+        <span>Mahnnoor Abbas</span>
+    </div>
+
+</div>
+
+
+    <nav>
+
+        <a href="#home">
+            Home
+        </a>
+
+        <a href="#properties">
+            Properties
+        </a>
+
+        <a href="#sources">
+            Property Sources
+        </a>
+
+        <a href="#about">
+            About
+        </a>
+
+    </nav>
+
+
+    <button
+    class="post-btn"
+    onclick="openLandForm()">
+
+    + Add Your Land
+
+</button>
+
+</header>
+
+
+
+<!-- =========================
+     HERO
+========================= -->
+
+<section class="hero"
+         id="home">
+
+
+    <div class="hero-content">
+
+
+        <p class="small-title">
+
+            PAKISTAN'S LAND RENTAL & BOOKING PLATFORM
+
+        </p>
+
+
+        <h1>
+
+            Find Land.
+            <br>
+
+            <span>
+                Anywhere in Pakistan.
+            </span>
+
+        </h1>
+
+
+        <p class="hero-text">
+
+            Search land for rent, lease and
+            booking from one simple platform.
+
+        </p>
+
+
+        <div class="advanced-search">
+
+
+            <div class="filter-group">
+
+                <label>
+                    City
+                </label>
+
+
+                <select id="cityFilter">
+
+                    <option value="all">
+                        All Pakistan
+                    </option>
+
+                    <option value="Lahore">
+                        Lahore
+                    </option>
+
+                    <option value="Islamabad">
+                        Islamabad
+                    </option>
+
+                    <option value="Karachi">
+                        Karachi
+                    </option>
+
+                    <option value="Rawalpindi">
+                        Rawalpindi
+                    </option>
+
+                    <option value="Peshawar">
+                        Peshawar
+                    </option>
+
+                    <option value="Multan">
+                        Multan
+                    </option>
+
+                    <option value="Faisalabad">
+                        Faisalabad
+                    </option>
+
+                </select>
+
+            </div>
+
+
+
+            <div class="filter-group">
+
+                <label>
+                    Land Type
+                </label>
+
+
+                <select id="typeFilter">
+
+                    <option value="all">
+                        All Types
+                    </option>
+
+                    <option value="Agricultural">
+                        Agricultural
+                    </option>
+
+                    <option value="Residential">
+                        Residential
+                    </option>
+
+                    <option value="Commercial">
+                        Commercial
+                    </option>
+
+                    <option value="Industrial">
+                        Industrial
+                    </option>
+
+                </select>
+
+            </div>
+
+
+
+            <div class="filter-group">
+
+                <label>
+                    Purpose
+                </label>
+
+
+                <select id="purposeFilter">
+
+                    <option value="all">
+                        Rent / Booking
+                    </option>
+
+                    <option value="Rent">
+                        Rent
+                    </option>
+
+                    <option value="Booking">
+                        Booking
+                    </option>
+
+                    <option value="Lease">
+                        Lease
+                    </option>
+
+                </select>
+
+            </div>
+
+
+
+            <button
+                class="search-btn"
+                onclick="applyFilters()">
+
+                🔍 Search
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================
+     AVAILABLE LAND
+========================= -->
+
+<section class="properties"
+         id="properties">
+
+
+    <div class="results-header">
+
+
+        <div>
+
+            <h2>
+                Available Land
+            </h2>
+
+            <p id="resultCount">
+                Showing all properties
+            </p>
+
+        </div>
+
+
+        <button
+            class="clear-btn"
+            onclick="clearFilters()">
+
+            Clear Filters
+
+        </button>
+
+    </div>
+
+
+
+    <div
+        class="property-container"
+        id="propertyContainer">
+
+
+
+        <!-- AGRICULTURAL -->
+
+        <div
+            class="property-card"
+            data-city="Lahore"
+            data-type="Agricultural"
+            data-purpose="Rent"
+            data-price="150000">
+
+
+            <div class="property-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80"
+                    alt="Agricultural Land">
+
+
+                <span class="badge">
+                    For Rent
+                </span>
+
+            </div>
+
+
+            <div class="property-info">
+
+
+                <span class="property-type">
+
+                    🌾 Agricultural
+
+                </span>
+
+
+                <h3>
+
+                    5 Kanal Agricultural Land
+
+                </h3>
+
+
+                <p class="location">
+
+                    📍 Lahore, Punjab
+
+                </p>
+
+
+                <p class="description">
+
+                    Fertile agricultural land
+                    suitable for farming,
+                    crops and livestock.
+
+                </p>
+
+
+                <div class="property-details">
+
+                    <span>
+                        📐 5 Kanal
+                    </span>
+
+                    <span>
+                        🔄 Rent
+                    </span>
+
+                </div>
+
+
+                <div class="property-bottom">
+
+
+                    <strong>
+
+                        PKR 150,000 / year
+
+                    </strong>
+
+
+                    <button
+                        onclick="viewProperty('Agricultural')">
+
+                        View
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- COMMERCIAL -->
+
+        <div
+            class="property-card"
+            data-city="Islamabad"
+            data-type="Commercial"
+            data-purpose="Rent"
+            data-price="250000">
+
+
+            <div class="property-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80"
+                    alt="Commercial Land">
+
+
+                <span class="badge">
+                    For Rent
+                </span>
+
+            </div>
+
+
+            <div class="property-info">
+
+
+                <span class="property-type">
+
+                    🏢 Commercial
+
+                </span>
+
+
+                <h3>
+
+                    Prime Commercial Plot
+
+                </h3>
+
+
+                <p class="location">
+
+                    📍 Islamabad, Pakistan
+
+                </p>
+
+
+                <p class="description">
+
+                    Prime commercial land
+                    suitable for offices,
+                    shops and businesses.
+
+                </p>
+
+
+                <div class="property-details">
+
+                    <span>
+                        📐 2 Kanal
+                    </span>
+
+                    <span>
+                        🔄 Rent
+                    </span>
+
+                </div>
+
+
+                <div class="property-bottom">
+
+
+                    <strong>
+
+                        PKR 250,000 / month
+
+                    </strong>
+
+
+                    <button
+                        onclick="viewProperty('Commercial')">
+
+                        View
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- RESIDENTIAL -->
+
+        <div
+            class="property-card"
+            data-city="Karachi"
+            data-type="Residential"
+            data-purpose="Booking"
+            data-price="80000">
+
+
+            <div class="property-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=900&q=80"
+                    alt="Residential Plot">
+
+
+                <span class="badge booking">
+                    Booking
+                </span>
+
+            </div>
+
+
+            <div class="property-info">
+
+
+                <span class="property-type">
+
+                    🏠 Residential
+
+                </span>
+
+
+                <h3>
+
+                    1 Kanal Residential Plot
+
+                </h3>
+
+
+                <p class="location">
+
+                    📍 Karachi, Sindh
+
+                </p>
+
+
+                <p class="description">
+
+                    Residential plot available
+                    for booking in a developed
+                    locality.
+
+                </p>
+
+
+                <div class="property-details">
+
+                    <span>
+                        📐 1 Kanal
+                    </span>
+
+                    <span>
+                        📅 Booking
+                    </span>
+
+                </div>
+
+
+                <div class="property-bottom">
+
+
+                    <strong>
+
+                        PKR 80,000 / month
+
+                    </strong>
+
+
+                    <button
+                        onclick="viewProperty('Residential')">
+
+                        View
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- INDUSTRIAL -->
+
+        <div
+            class="property-card"
+            data-city="Rawalpindi"
+            data-type="Industrial"
+            data-purpose="Rent"
+            data-price="400000">
+
+
+            <div class="property-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1565610222536-ef125c59da2e?auto=format&fit=crop&w=900&q=80"
+                    alt="Industrial Land">
+
+
+                <span class="badge">
+                    For Rent
+                </span>
+
+            </div>
+
+
+            <div class="property-info">
+
+
+                <span class="property-type">
+
+                    🏭 Industrial
+
+                </span>
+
+
+                <h3>
+
+                    10 Kanal Industrial Land
+
+                </h3>
+
+
+                <p class="location">
+
+                    📍 Rawalpindi, Punjab
+
+                </p>
+
+
+                <p class="description">
+
+                    Suitable for factory,
+                    warehouse and industrial
+                    activities.
+
+                </p>
+
+
+                <div class="property-details">
+
+                    <span>
+                        📐 10 Kanal
+                    </span>
+
+                    <span>
+                        🔄 Rent
+                    </span>
+
+                </div>
+
+
+                <div class="property-bottom">
+
+
+                    <strong>
+
+                        PKR 400,000 / month
+
+                    </strong>
+
+
+                    <button
+                        onclick="viewProperty('Industrial')">
+
+                        View
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- AGRICULTURAL PESHAWAR -->
+
+        <div
+            class="property-card"
+            data-city="Peshawar"
+            data-type="Agricultural"
+            data-purpose="Lease"
+            data-price="100000">
+
+
+            <div class="property-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=900&q=80"
+                    alt="Farm Land">
+
+
+                <span class="badge lease">
+                    For Lease
+                </span>
+
+            </div>
+
+
+            <div class="property-info">
+
+
+                <span class="property-type">
+
+                    🌾 Agricultural
+
+                </span>
+
+
+                <h3>
+
+                    8 Kanal Farm Land
+
+                </h3>
+
+
+                <p class="location">
+
+                    📍 Peshawar, KPK
+
+                </p>
+
+
+                <p class="description">
+
+                    Large agricultural land
+                    available for long-term
+                    lease.
+
+                </p>
+
+
+                <div class="property-details">
+
+                    <span>
+                        📐 8 Kanal
+                    </span>
+
+                    <span>
+                        📄 Lease
+                    </span>
+
+                </div>
+
+
+                <div class="property-bottom">
+
+
+                    <strong>
+
+                        PKR 100,000 / year
+
+                    </strong>
+
+
+                    <button
+                        onclick="viewProperty('Agricultural')">
+
+                        View
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+
+
+    <div
+        id="noResults"
+        class="no-results">
+
+        <h3>
+            No land found
+        </h3>
+
+        <p>
+            Try changing your filters.
+        </p>
+
+    </div>
+
+
+</section>
+
+
+
+<!-- ==================================================
+     PROPERTY SOURCES
+================================================== -->
+
+<section
+    class="sources-section"
+    id="sources">
+
+
+    <div class="sources-heading">
+
+
+        <p class="small-title">
+
+            PAKISTAN PROPERTY SOURCES
+
+        </p>
+
+
+        <h2>
+
+            Search From
+
+            <span>
+                Multiple Property Websites
+            </span>
+
+        </h2>
+
+
+        <p>
+
+            Find Pakistani land and property
+            from different websites through
+            one simple platform.
+
+        </p>
+
+    </div>
+
+
+
+    <!-- SOURCE SEARCH -->
+
+    <div class="source-search-box">
+
+
+        <div class="source-field">
+
+            <label>
+                City
+            </label>
+
+
+            <select id="sourceCity">
+
+                <option value="Lahore">
+                    Lahore
+                </option>
+
+                <option value="Islamabad">
+                    Islamabad
+                </option>
+
+                <option value="Karachi">
+                    Karachi
+                </option>
+
+                <option value="Rawalpindi">
+                    Rawalpindi
+                </option>
+
+                <option value="Peshawar">
+                    Peshawar
+                </option>
+
+                <option value="Multan">
+                    Multan
+                </option>
+
+                <option value="Faisalabad">
+                    Faisalabad
+                </option>
+
+            </select>
+
+        </div>
+
+
+
+        <div class="source-field">
+
+            <label>
+                Land Type
+            </label>
+
+
+            <select id="sourceType">
+
+                <option value="Agricultural">
+                    Agricultural
+                </option>
+
+                <option value="Residential">
+                    Residential
+                </option>
+
+                <option value="Commercial">
+                    Commercial
+                </option>
+
+                <option value="Industrial">
+                    Industrial
+                </option>
+
+                <option value="Farm">
+                    Farm Land
+                </option>
+
+            </select>
+
+        </div>
+
+
+
+        <div class="source-field">
+
+            <label>
+                Purpose
+            </label>
+
+
+            <select id="sourcePurpose">
+
+                <option value="rent">
+                    Rent
+                </option>
+
+                <option value="sale">
+                    Sale
+                </option>
+
+                <option value="lease">
+                    Lease
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <button
+            class="source-search-btn"
+            onclick="searchAllSources()">
+
+            🔎 Search All Websites
+
+        </button>
+
+    </div>
+
+
+
+    <!-- WEBSITE CARDS -->
+
+    <div class="source-cards">
+
+
+        <!-- ZAMEEN -->
+
+        <div class="source-card">
+
+
+            <div class="source-logo">
+                🏠
+            </div>
+
+
+            <h3>
+                Zameen.com
+            </h3>
+
+
+            <p>
+
+                Search property and land
+                listings across Pakistan.
+
+            </p>
+
+
+            <button
+                onclick="searchSource('zameen')">
+
+                Search Zameen
+
+            </button>
+
+        </div>
+
+
+
+        <!-- OLX -->
+
+        <div class="source-card">
+
+
+            <div class="source-logo">
+                🛒
+            </div>
+
+
+            <h3>
+                OLX Pakistan
+            </h3>
+
+
+            <p>
+
+                Search land and property
+                listings across Pakistan.
+
+            </p>
+
+
+            <button
+                onclick="searchSource('olx')">
+
+                Search OLX
+
+            </button>
+
+        </div>
+
+
+
+        <!-- GRAANA -->
+
+        <div class="source-card">
+
+
+            <div class="source-logo">
+                🏢
+            </div>
+
+
+            <h3>
+                Graana
+            </h3>
+
+
+            <p>
+
+                Explore Pakistani property
+                listings.
+
+            </p>
+
+
+            <button
+                onclick="searchSource('graana')">
+
+                Search Graana
+
+            </button>
+
+        </div>
+
+
+
+        <!-- LAMUDI -->
+
+        <div class="source-card">
+
+
+            <div class="source-logo">
+                🏘️
+            </div>
+
+
+            <h3>
+                Lamudi Pakistan
+            </h3>
+
+
+            <p>
+
+                Search land and property
+                listings.
+
+            </p>
+
+
+            <button
+                onclick="searchSource('lamudi')">
+
+                Search Lamudi
+
+            </button>
+
+        </div>
+
+
+
+        <!-- AGENCY21 -->
+
+        <div class="source-card">
+
+
+            <div class="source-logo">
+                🏙️
+            </div>
+
+
+            <h3>
+                Agency21
+
+            </h3>
+
+
+            <p>
+
+                Explore property opportunities
+                across Pakistan.
+
+            </p>
+
+
+            <button
+                onclick="searchSource('agency21')">
+
+                Search Agency21
+
+            </button>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================
+     ABOUT
+========================= -->
+
+<section
+    class="about"
+    id="about">
+
+
+    <div>
+
+
+        <p class="small-title dark">
+
+            ABOUT LANDHUB
+
+        </p>
+
+
+        <h2>
+
+            Everything You Need,
+
+            <span>
+                In One Place.
+            </span>
+
+        </h2>
+
+
+        <p>
+
+            LandHub Pakistan aims to make
+            finding land easier by bringing
+            different types of land listings
+            and property sources into one
+            user-friendly platform.
+
+        </p>
+
+
+        <button
+    class="main-btn"
+    onclick="goToProperties()">
+
+    Explore Properties
+
+</button>
+
+    </div>
+
+
+
+    <div class="about-box">
+
+
+        <div>
+
+            <strong>
+                100+
+            </strong>
+
+            <p>
+                Listings
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <strong>
+                20+
+            </strong>
+
+            <p>
+                Cities
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <strong>
+                5+
+            </strong>
+
+            <p>
+                Property Sources
+            </p>
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+
+    <div class="logo">
+
+        🌿 LandHub Pakistan
+
+    </div>
+
+
+    <p>
+
+        © 2026 LandHub Pakistan
+
+    </p>
+
+
+</footer>
+
+
+
+<script src="script.js"></script>
+
+<!-- =========================
+     ADD YOUR LAND
+========================= -->
+
+<div
+    class="land-modal"
+    id="landModal">
+
+    <div class="land-form">
+
+        <button
+            class="close-form"
+            onclick="closeLandForm()">
+
+            ×
+
+        </button>
+
+
+        <h2>
+            Add Your Land
+        </h2>
+
+        <p class="form-intro">
+            Add your land details and
+            connect with potential users.
+        </p>
+
+
+        <!-- IMAGE -->
+
+        <div class="upload-area">
+
+            <label for="landImage">
+
+                📷
+
+                <span>
+                    Upload Land Picture
+                </span>
+
+                <small>
+                    Click here to choose a picture
+                </small>
+
+            </label>
+
+
+            <input
+                type="file"
+                id="landImage"
+                accept="image/*"
+                capture="environment"
+                onchange="previewLandImage(event)">
+
+
+            <img
+                id="imagePreview"
+                class="image-preview"
+                alt="Land Preview">
+
+        </div>
+
+
+        <!-- LAND TITLE -->
+
+        <div class="form-group">
+
+            <label>
+                Land Title
+            </label>
+
+            <input
+                type="text"
+                id="landTitle"
+                placeholder="e.g. 5 Kanal Agricultural Land">
+
+        </div>
+
+
+        <!-- LAND TYPE -->
+
+        <div class="form-group">
+
+            <label>
+                Land Type
+            </label>
+
+            <select id="landType">
+
+                <option value="">
+                    Select Land Type
+                </option>
+
+                <option value="Agricultural">
+                    🌾 Agricultural
+                </option>
+
+                <option value="Residential">
+                    🏠 Residential
+                </option>
+
+                <option value="Commercial">
+                    🏢 Commercial
+                </option>
+
+                <option value="Industrial">
+                    🏭 Industrial
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <!-- AREA -->
+
+        <div class="form-row">
+
+            <div class="form-group">
+
+                <label>
+                    Area
+                </label>
+
+                <input
+                    type="number"
+                    id="landArea"
+                    placeholder="e.g. 5">
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>
+                    Unit
+                </label>
+
+                <select id="areaUnit">
+
+                    <option value="Kanal">
+                        Kanal
+                    </option>
+
+                    <option value="Marla">
+                        Marla
+                    </option>
+
+                    <option value="Acre">
+                        Acre
+                    </option>
+
+                    <option value="Square Feet">
+                        Square Feet
+                    </option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+
+        <!-- CITY -->
+
+        <div class="form-group">
+
+            <label>
+                Location / City
+            </label>
+
+            <input
+                type="text"
+                id="landLocation"
+                placeholder="e.g. Lahore, Punjab">
+
+        </div>
+
+
+        <!-- PURPOSE -->
+
+        <div class="form-group">
+
+            <label>
+                Available For
+            </label>
+
+            <select id="landPurpose">
+
+                <option value="">
+                    Select Purpose
+                </option>
+
+                <option value="Rent">
+                    Rent
+                </option>
+
+                <option value="Lease">
+                    Lease
+                </option>
+
+                <option value="Booking">
+                    Booking
+                </option>
+
+                <option value="Sale">
+                    Sale
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <!-- PRICE -->
+
+        <div class="form-group">
+
+            <label>
+                Price
+            </label>
+
+            <input
+                type="number"
+                id="landPrice"
+                placeholder="Enter price in PKR">
+
+        </div>
+
+
+        <!-- DESCRIPTION -->
+
+        <div class="form-group">
+
+            <label>
+                Land Details
+            </label>
+
+            <textarea
+                id="landDescription"
+                rows="4"
+                placeholder="Describe your land..."></textarea>
+
+        </div>
+
+
+        <!-- CONTACT -->
+
+        <div class="form-group">
+
+            <label>
+                Contact Number
+            </label>
+
+            <input
+                type="tel"
+                id="landContact"
+                placeholder="03XX XXXXXXX">
+
+        </div>
+
+
+        <button
+            class="submit-land"
+            onclick="submitLand()">
+
+            ✓ Add My Land
+
+        </button>
+
+
+        <p class="privacy-note">
+
+            🔒 Your contact information will only
+            be used for property inquiries.
+
+        </p>
+
+    </div>
+
+</div>
+<div class="land-modal" id="landModal"></div>
+</body>
+
+</html>
